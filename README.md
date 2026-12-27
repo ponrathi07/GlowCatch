@@ -129,7 +129,7 @@ Diwali-Dash/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/PONRATHI07/Diwali-Dash.git
+git clone https://github.com/ponrathi07/Diwali-Dash.git
 ```
 
 **2. Open the project folder**
