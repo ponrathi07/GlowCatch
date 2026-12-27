@@ -1,0 +1,67 @@
+<CodeBlock language="html" editable>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diwali Dash - Festival of Lights</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🪔 Diwali Dash 🪔</h1>
+        <p>Collect the lights. Celebrate Diwali!</p>
+    </header>
+
+
+<main>
+<section class="scoreboard">
+<div>⭐ Score: <span id="score">0</span></div>
+<div>❤️ Lives: <span id="lives">3</span></div>
+<div>⏱️ Time: <span id="timer">60</span>s</div>
+</section>
+
+<div class="game-container">
+<canvas id="gameCanvas" width="800" height="450"></canvas>
+<div id="message">
+<h2>Ready to Celebrate?</h2>
+<p>Collect 🪔 and 🍬. Avoid 🧨!</p>
+<button id="startBtn">Start Game</button>
+</div>
+</div>
+
+<div class="hand-controls">
+
+    <button id="cameraBtn">
+        📷 Enable Hand Control
+    </button>
+
+    <button id="stopBtn" class="stop-button">
+        ⏹ STOP GAME
+    </button>
+
+    <p id="cameraStatus">
+        Camera not connected
+    </p>
+
+    <video id="input_video" autoplay playsinline muted></video>
+
+</div>
+
+<p class="instructions">
+Use ← → arrow keys or buttons to move.
+Collect diyas and sweets. Avoid firecrackers!
+</p>
+</main>
+
+<footer>
+<p>✨ Made with love for the Festival of Lights ✨</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+</CodeBlock>
